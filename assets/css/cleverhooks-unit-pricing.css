@@ -1,0 +1,14 @@
+/* Clever Hooks Unit Pricing for WooCommerce storefront styles */
+.unitlabel-price {
+	display: inline-block;
+	margin-left: 0.45em;
+	font-size: 0.85em;
+	font-weight: 400;
+	opacity: 0.82;
+	white-space: nowrap;
+}
+
+.unitlabel-price--secondary {
+	margin-left: 0.35em;
+	opacity: 0.72;
+}

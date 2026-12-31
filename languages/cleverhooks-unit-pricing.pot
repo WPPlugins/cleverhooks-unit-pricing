@@ -1,0 +1,262 @@
+# Copyright (C) 2026 Clever Hooks
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Content-Transfer-Encoding: 8bit\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"POT-Creation-Date: 2026-12-28T06:20:12+00:00\n"
+"Project-Id-Version: Clever Hooks Unit Pricing for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/cleverhooks-unit-pricing\n"
+"X-Domain: cleverhooks-unit-pricing\n"
+"X-Generator: WP-CLI 3.0.1\n"
+
+#. Plugin Name of the plugin
+#: cleverhooks-unit-pricing.php:3
+msgid "Clever Hooks Unit Pricing for WooCommerce"
+msgstr ""
+
+#. Description of the plugin
+#: cleverhooks-unit-pricing.php:4
+msgid "Show calculated unit prices (per 100 g, 1 kg, 100 ml, 1 L, 1 m, or 1 m²) on WooCommerce product pages using a dedicated net-quantity field separate from shipping weight."
+msgstr ""
+
+#. Author of the plugin
+#: cleverhooks-unit-pricing.php:9
+msgid "Clever Hooks"
+msgstr ""
+
+#. Author URI of the plugin
+#: cleverhooks-unit-pricing.php:10
+msgid "https://cleverhooks.com"
+msgstr ""
+
+#: cleverhooks-unit-pricing.php:91
+msgid "Clever Hooks Unit Pricing for WooCommerce requires WooCommerce to be installed and active."
+msgstr ""
+
+#: src/class-calculator.php:39
+msgid "g (grams)"
+msgstr ""
+
+#: src/class-calculator.php:44
+msgid "kg (kilograms)"
+msgstr ""
+
+#: src/class-calculator.php:49
+msgid "ml (millilitres)"
+msgstr ""
+
+#: src/class-calculator.php:54
+msgid "L (litres)"
+msgstr ""
+
+#: src/class-calculator.php:59
+msgid "m (metres)"
+msgstr ""
+
+#: src/class-calculator.php:64
+msgid "m² (square metres)"
+msgstr ""
+
+#: src/class-calculator.php:79
+msgid "100 g"
+msgstr ""
+
+#: src/class-calculator.php:80
+msgid "Per 100 g"
+msgstr ""
+
+#: src/class-calculator.php:85
+msgid "1 kg"
+msgstr ""
+
+#: src/class-calculator.php:86
+msgid "Per 1 kg"
+msgstr ""
+
+#: src/class-calculator.php:91
+msgid "100 ml"
+msgstr ""
+
+#: src/class-calculator.php:92
+msgid "Per 100 ml"
+msgstr ""
+
+#: src/class-calculator.php:97
+msgid "1 L"
+msgstr ""
+
+#: src/class-calculator.php:98
+msgid "Per 1 L"
+msgstr ""
+
+#: src/class-calculator.php:103
+msgid "1 m"
+msgstr ""
+
+#: src/class-calculator.php:104
+msgid "Per 1 m"
+msgstr ""
+
+#: src/class-calculator.php:109
+msgid "1 m²"
+msgstr ""
+
+#: src/class-calculator.php:110
+msgid "Per 1 m²"
+msgstr ""
+
+#: src/class-plugin.php:115
+msgid "Settings"
+msgstr ""
+
+#: src/class-product-meta.php:52
+#: src/class-settings.php:26
+msgid "Unit Pricing"
+msgstr ""
+
+#: src/class-product-meta.php:72
+msgid "Select unit…"
+msgstr ""
+
+#: src/class-product-meta.php:83
+msgid "Stored separately from WooCommerce shipping weight. Leave net quantity empty to hide the unit price for this product."
+msgstr ""
+
+#: src/class-product-meta.php:89
+msgid "Net quantity"
+msgstr ""
+
+#: src/class-product-meta.php:90
+msgid "Product net content (for example, 500 for a 500 g bag or 750 for a 750 ml bottle)."
+msgstr ""
+
+#: src/class-product-meta.php:104
+msgid "Net unit"
+msgstr ""
+
+#: src/class-product-meta.php:105
+msgid "Measurement unit for the net quantity above."
+msgstr ""
+
+#: src/class-product-meta.php:115
+msgid "Opt out"
+msgstr ""
+
+#: src/class-product-meta.php:116
+msgid "Do not show a unit price on this product"
+msgstr ""
+
+#: src/class-product-meta.php:178
+msgid "Inherit / none"
+msgstr ""
+
+#: src/class-product-meta.php:191
+msgid "Net quantity (unit pricing)"
+msgstr ""
+
+#: src/class-product-meta.php:206
+msgid "Net unit (unit pricing)"
+msgstr ""
+
+#: src/class-product-meta.php:217
+msgid "Hide unit price for this variation"
+msgstr ""
+
+#: src/class-settings.php:44
+msgid "Unit Pricing settings"
+msgstr ""
+
+#: src/class-settings.php:46
+msgid "Clever Hooks Unit Pricing calculates and displays a unit price from each product’s net quantity. Price-indication rules vary by country and product type; this plugin is a calculator and editable label, not legal advice."
+msgstr ""
+
+#: src/class-settings.php:50
+msgid "Enable unit pricing"
+msgstr ""
+
+#: src/class-settings.php:51
+msgid "Display calculated unit prices on product pages"
+msgstr ""
+
+#: src/class-settings.php:57
+msgid "Default reference"
+msgstr ""
+
+#: src/class-settings.php:58
+msgid "Preferred reference unit when a product’s unit can convert to it (e.g. grams to 100 g or 1 kg). Products in another measurement family automatically use that family’s standard reference."
+msgstr ""
+
+#: src/class-settings.php:67
+msgid "Label template"
+msgstr ""
+
+#: src/class-settings.php:68
+msgid "Available placeholders: {price} and {reference}. Example: {price} / {reference}"
+msgstr ""
+
+#: src/class-settings.php:76
+msgid "Tax basis"
+msgstr ""
+
+#: src/class-settings.php:77
+msgid "Choose whether unit prices follow your shop’s tax display setting or always include/exclude tax."
+msgstr ""
+
+#: src/class-settings.php:83
+msgid "Follow shop display (default)"
+msgstr ""
+
+#: src/class-settings.php:84
+msgid "Including tax"
+msgstr ""
+
+#: src/class-settings.php:85
+msgid "Excluding tax"
+msgstr ""
+
+#: src/class-settings.php:90
+msgid "Use sale price when on sale"
+msgstr ""
+
+#: src/class-settings.php:91
+msgid "Calculate the unit price from the active sale price when a product is on sale"
+msgstr ""
+
+#: src/class-settings.php:97
+msgid "Decimal places"
+msgstr ""
+
+#: src/class-settings.php:98
+msgid "Leave blank to follow WooCommerce’s price decimal places. Uses standard half-up rounding."
+msgstr ""
+
+#: src/class-settings.php:110
+msgid "Hide if quantity is missing"
+msgstr ""
+
+#: src/class-settings.php:111
+msgid "Do not show a label when a product has no net quantity or a zero quantity"
+msgstr ""
+
+#: src/class-settings.php:117
+msgid "Delete data on uninstall"
+msgstr ""
+
+#: src/class-settings.php:118
+msgid "Remove all Unit Pricing settings and product net-quantity fields when the plugin is deleted"
+msgstr ""
+
+#. translators: %s: link to Clever Hooks website
+#: src/class-settings.php:184
+#, php-format
+msgid "Need unit prices on shop and category archives, category/tag exclusions, per-product label overrides, or a second reference unit? Learn more about Clever Hooks Unit Pricing Pro at %s."
+msgstr ""
+
+#: src/class-settings.php:187
+msgid "Dismiss"
+msgstr ""
